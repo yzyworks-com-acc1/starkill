@@ -12,23 +12,17 @@
 </p>
 
 # Features
-- **Build-in library** _(see [build-in libraries](BuildIn_Libraries.md) artists list that are available to stream for free)_
-- **Build-in ViPER FX audio processing engine** _(full capabilities of original project, without root)_
-- **Music Algorithm** _(artist's Station, "Discover" station; "Autoplay" feature gives capability of recommendations on-device with algorithms by unique properties like related artists, overall playtime and other)_
-- **Lyrics 1:1 Apple Music** _(smooth experience, supports letter-by-letter lyrics)_
-- **True Hi-Res Lossless playback** _(special function where audio bypasses AudioFlinger's resamping for USB DACs; for Bluetooth and others - still Lossless but with AudioFlinger's resamping)_
-- **Tag system** _(only trough remote library if supported so)_
-- **Playful animated M3E interface** _(Material 3 Expressive)_
-- **Remote library & streaming support** _(self hosted library with minimal setup of HTTP server with SSL)_
-- **Lightweight** _(by performance && app size)_
-- **Listening statistics** _(how much was spent listening to artist/playlist/track/album per day/weeks/months/all time)_
+- **ViperFX build-in**: very powerful and detailed audio engine inside without root _(basically an advanced EQ)_
+- **True Hi-Res Lossless**: for setups that include USB DAC, app let's you bypass Android's _(AudioFlinger's)_ resampling to achieve actual Lossless
+- **Entire free library**: Ye, Don Toliver, OsamaSon and many many other are available for free in Lossless quality! _(if there's no your favorite artist there, request one)_
+- **Self-hosting**: self-host your own library! (read [how to](SelfHosting.md))
+- **Stations & recommendation algorithms**
+- **Replay of the year/current**: lets see your listening stats of the year in reel/story format _(or Replay of current time, which is available for every time of the year)_
+- **Discord Rich Presence**: display what you're listening to in your Discord profile
 
 ## Supported devices:
 - **Android version 8.0 and higher** _(minimal SDK version 26)_
-- **ARM64, x86_64 device** _(`archabi-v7a` is not supported for now, v2.1 release will support it)_
+- **ARM64, x86_64 device** _(`archabi-v7a` soon)_
 
 # Other
-- [**App Documentaion on sertain things**](AppDocumentationQAtypa.md)
-- [**Self-Hosting Full Guide/Instructions**](SetupSelfHostedSolution.md)
-- [**WholeLib Info Board**](WholeLibInfo.md)
-- [**LVP Tags Documentation** _(related to Self-Hosting solution, recommended to use with)_](LVP_TagsDocumentation.md)
+- [Self Hosting](SelfHosting.md)
