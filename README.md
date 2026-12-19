@@ -21,7 +21,7 @@
 
 ## Supported devices:
 - **Android version 8.0 and higher** _(minimal SDK version 26)_
-- **ARM64, x86_64 device** _(`archabi-v7a` soon)_
+- **ARM64** _(v8a)_, **ARM32** _(v7a)_, **x86_64** devices
 
 # Other
 - [Self Hosting](SelfHosting.md)
