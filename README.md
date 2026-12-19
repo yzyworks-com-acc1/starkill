@@ -1,8 +1,7 @@
 <p align="center"><img src="AppLogo.jpg" width="175"/></p>
 <h1 align="center">starkill</h1>
 <p align="center">
-  <strong>Lightweight Android M3E player with lossless playback</strong><br>
-  Playful M3E player with animated UI, Apple Music-style lyrics, and remote libraries
+  <strong>Basically an Apple Music with self-hosting!</strong><br>
 </p>
 <p align="center">
   <img src="LibraryView.jpg" width="24%"/>
