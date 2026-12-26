@@ -19,7 +19,7 @@
 - **Replay of the year/current**: lets see your listening stats of the year in reel/story format _(or Replay of current time, which is available for every time of the year)_
 - **Discord Rich Presence**: display what you're listening to in your Discord profile
 ------
-## This is not an YT/Soundcloud wrapper! App uses own servers for lossless with option to use YT (yt-dlp) if something is not in library
+## This is not an YT/Soundcloud wrapper! App uses own servers for lossless, with optional choice to use YT _(YT for videos/YT Music support with SponsorBlock)_
 -------
 ## Supported devices:
 - **Android version 8.0 and higher** _(minimal SDK version 26)_
