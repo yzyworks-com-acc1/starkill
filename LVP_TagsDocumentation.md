@@ -5,10 +5,10 @@
 | LVP Short Tag | Description |
 | --- | --- |
 | LL | Audio is lossless quality |
-| AI_V | Audio contains more than xx% of leading AI vocals (recommended to use 5-20%) |
-| UR | Un-Released audio. Use for leaked/not on streaming services audios |
-| CC | Listenning Party / Concert |
-| SL | Studio Leak. |
+| AI_V | Audio has AI vocals (mainly for albums like `BULLY [V1]` that introduced AI filter on top of original vocals (most of them are unlistenable due AI audio artefacts, like shown in `LOSING YOUR MIND [V1]` on `BULLY`)) |
+| UR | Unreleased (track is not on streaming platforms (like AM, Spotify, Tidal), basically leaked or remix) |
+| CC | Listening Party / Concert (sometimes artists play their unreleased music to tease or other) |
+| SL | Studio Leak (recording or digital snippet) |
 | LD | Leading track _(track is gonna be shown in main tracklist)_ |
 
 ## Tip to how to add/edit tag/s to audio metadata
